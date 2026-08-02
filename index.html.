@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fan Page Hub</title>
+    <style>
+        /* Modern Dark Theme Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #2575fc;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Embed Media Wrapper */
+        .media-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            margin-bottom: 40px;
+        }
+
+        .media-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Info Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+            text-align: left;
+        }
+
+        .card h3 {
+            color: #2575fc;
+            margin-top: 0;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #1e1e1e;
+            font-size: 0.9rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Banner Section -->
+    <header>
+        <h1>ULTIMATE FAN PAGE</h1>
+        <p class="subtitle">Dedicated to the greatest universe ever created</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Featured Media (Embedded Video) -->
+        <h2 class="section-title">Featured Trailer / Highlights</h2>
+        <div class="media-container">
+            <!-- Replace the YouTube Embed URL below with your favorite video! -->
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+        </div>
+
+        <!-- Info / Lore Section -->
+        <h2 class="section-title">Highlights & Info</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>⭐ Favorite Character / Item</h3>
+                <p>Add a description of your favorite character, scene, album, or moment here.</p>
+            </div>
+            <div class="card">
+                <h3>📖 Key Lore / Facts</h3>
+                <p>Share interesting trivia, secret Easter eggs, or backstory about the franchise.</p>
+            </div>
+            <div class="card">
+                <h3>🎧 Fan Soundtrack</h3>
+                <p>Explain why this topic has the best music, aesthetics, or community vibes.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ by a huge fan | Unofficial Fan Page</p>
+    </footer>
+
+</body>
+</html>
